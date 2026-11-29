@@ -1,7 +1,7 @@
 # FastDown-Web · Official Site
 
 > **Visit the interactive site → [https://shiyi8686.github.io/FastDown-Web/](https://shiyi8686.github.io/FastDown-Web/)**  
-> 中文版 → [https://shiyi8686.github.io/FastDown-Web/](https://shiyi8686.github.io/FastDown-Web/)
+> 简体中文版 → [中文官网](https://shiyi8686.github.io/FastDown/)
 
 ---
 
@@ -53,11 +53,11 @@
 
 ## ⬇️ Download
 
-Grab the latest build from [**Releases**](../../releases/latest):
+Grab the latest build from [**Releases**](https://github.com/shiyi8686/FastDown/releases/latest):
 
 | File | Description |
 |---|---|
-| `FastDown_v6.2_Setup_win64.zip` | Installer (setup wizard + client + browser extension + manual) |
+| [**FastDown_v6.2_Setup_win64.zip**](https://github.com/shiyi8686/FastDown/releases/download/v6.2/FastDown_v6.2_Setup_win64.zip) | Installer (setup wizard + client + browser extension + manual) |
 | `FastDown_v6.1_Tutorial_zh.mp4` | 6-minute video tutorial (Chinese narration, subtitles included) |
 
 Unzip and run `FastDown_Setup.exe`. **Keep the `FastDown` folder next to `FastDown_Setup.exe`** — the installer copies files from it.
