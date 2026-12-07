@@ -1,6 +1,6 @@
 # FastDown-Web · Official Site
 
-> **Visit the interactive site → [https://shiyi8686.github.io/FastDown-Web-Downloader/](https://shiyi8686.github.io/FastDown-Web-Downloader/)**  
+> **Visit the interactive site → [https://shiyi8686.github.io/FastDown-Downloader-Web/](https://shiyi8686.github.io/FastDown-Downloader-Web/)**  
 > 简体中文版 → [中文官网](https://shiyi8686.github.io/FastDown/)
 
 ---
