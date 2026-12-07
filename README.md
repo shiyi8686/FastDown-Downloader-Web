@@ -1,6 +1,6 @@
 # FastDown-Web · Official Site
 
-> **Visit the interactive site → [https://shiyi8686.github.io/FastDown-Web/](https://shiyi8686.github.io/FastDown-Web/)**  
+> **Visit the interactive site → [https://shiyi8686.github.io/FastDown-Web-Downloader/](https://shiyi8686.github.io/FastDown-Web-Downloader/)**  
 > 简体中文版 → [中文官网](https://shiyi8686.github.io/FastDown/)
 
 ---
@@ -53,11 +53,11 @@
 
 ## ⬇️ Download
 
-Grab the latest build from [**Releases**](https://github.com/shiyi8686/FastDown/releases/latest):
+Grab the latest build from [**Releases**](https://github.com/shiyi8686/FastDown-Downloader/releases/latest):
 
 | File | Description |
 |---|---|
-| [**FastDown_v6.2_Setup_win64.zip**](https://github.com/shiyi8686/FastDown/releases/download/v6.2/FastDown_v6.2_Setup_win64.zip) | Installer (setup wizard + client + browser extension + manual) |
+| [**FastDown_v6.2_Setup_win64.zip**](https://github.com/shiyi8686/FastDown-Downloader/releases/download/v6.2/FastDown_v6.2_Setup_win64.zip) | Installer (setup wizard + client + browser extension + manual) |
 | `FastDown_v6.1_Tutorial_zh.mp4` | 6-minute video tutorial (Chinese narration, subtitles included) |
 
 Unzip and run `FastDown_Setup.exe`. **Keep the `FastDown` folder next to `FastDown_Setup.exe`** — the installer copies files from it.
@@ -70,8 +70,8 @@ Unzip and run `FastDown_Setup.exe`. **Keep the `FastDown` folder next to `FastDo
 
 ▶ **Click the cover to play** (Bilibili, 6 minutes, Chinese subtitles)
 
-- Offline copy: [`FastDown_v6.1_Tutorial_zh.mp4`](https://github.com/shiyi8686/FastDown/releases/download/v6.1/FastDown_v6.1_Tutorial_zh.mp4) (259 MB)
-- Subtitles: [Chinese](https://github.com/shiyi8686/FastDown/releases/download/v6.1/FastDown_v6.1_Tutorial_zh.srt) · [English](https://github.com/shiyi8686/FastDown/releases/download/v6.1/FastDown_v6.1_Tutorial_en.srt)
+- Offline copy: [`FastDown_v6.1_Tutorial_zh.mp4`](https://github.com/shiyi8686/FastDown-Downloader/releases/download/v6.1/FastDown_v6.1_Tutorial_zh.mp4) (259 MB)
+- Subtitles: [Chinese](https://github.com/shiyi8686/FastDown-Downloader/releases/download/v6.1/FastDown_v6.1_Tutorial_zh.srt) · [English](https://github.com/shiyi8686/FastDown-Downloader/releases/download/v6.1/FastDown_v6.1_Tutorial_en.srt)
 
 > The UI is currently Chinese-only (an English option is on the roadmap). English subtitles are provided for the tutorial.
 
